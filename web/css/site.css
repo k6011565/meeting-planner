@@ -1,0 +1,379 @@
+main > .container {
+    padding: 70px 15px 20px;
+}
+
+.footer {
+    background-color: #f5f5f5;
+    font-size: .9em;
+    height: 60px;
+}
+
+.footer > .container {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.not-set {
+    color: #c55;
+    font-style: italic;
+}
+
+/* add sorting icons to gridview sort links */
+a.asc:after, a.desc:after {
+    content: '';
+    left: 3px;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border: solid 5px transparent;
+    margin: 4px 4px 2px 4px;
+    background: transparent;
+}
+
+a.asc:after {
+    border-bottom: solid 7px #212529;
+    border-top-width: 0;
+}
+
+a.desc:after {
+    border-top: solid 7px #212529;
+    border-bottom-width: 0;
+}
+
+.grid-view th {
+    white-space: nowrap;
+}
+
+.hint-block {
+    display: block;
+    margin-top: 5px;
+    color: #999;
+}
+
+.error-summary {
+    color: #a94442;
+    background: #fdf7f7;
+    border-left: 3px solid #eed3d7;
+    padding: 10px 20px;
+    margin: 0 0 15px 0;
+}
+
+/* align the logout "link" (button in form) of the navbar */
+.nav li > form > button.logout {
+    padding-top: 7px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+@media(max-width:767px) {
+    .nav li > form > button.logout {
+        display:block;
+        text-align: left;
+        width: 100%;
+        padding: 10px 0;
+    }
+}
+
+.nav > li > form > button.logout:focus,
+.nav > li > form > button.logout:hover {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.nav > li > form > button.logout:focus {
+    outline: none;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+
+body {
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: #333;
+}
+
+.navbar-dark.bg-dark {
+    background-color: #1d3557 !important;
+}
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #fff !important;
+}
+
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    background-color: #1d3557;
+    border-color: #1d3557;
+    border-radius: 6px;
+    font-weight: 500;
+}
+.btn-primary:hover {
+    background-color: #14243b;
+    border-color: #14243b;
+}
+
+.form-control, .custom-select {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    padding: 0.375rem 0.75rem;
+}
+
+.list-group-item {
+    border: 1px solid #e9ecef;
+    border-radius: 8px !important;
+    margin-bottom: 15px;
+    padding: 20px;
+    transition: all 0.2s ease;
+}
+.list-group-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.list-group-item h5 {
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+
+.text-muted {
+    color: #6c757d !important;
+    font-size: 0.9em;
+}
+
+.btn-outline-secondary {
+    color: #6c757d;
+    border-color: #6c757d;
+}
+.btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: #fff;
+}
+.btn-outline-danger {
+    color: #dc3545;
+    border-color: #dc3545;
+}
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+/* стрелочки */
+
+select.form-control {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 16px 12px;
+
+    padding-right: 2.25rem;
+}
+
+select.form-control:hover {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%231d3557' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+}
+
+/* вход регистрация */
+
+.site-login, .site-signup {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+}
+
+.auth-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 450px;
+    border: 1px solid #e9ecef;
+}
+
+.auth-card h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1d3557;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.auth-card p {
+    text-align: center;
+    color: #6c757d;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+.auth-card .form-group {
+    margin-bottom: 20px;
+}
+
+.auth-card .form-control {
+    height: 45px;
+    font-size: 1rem;
+}
+
+
+.auth-card .btn {
+    width: 100%;
+    height: 45px;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.auth-card .auth-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    border-top: 1px solid #e9ecef;
+    padding-top: 20px;
+}
+
+.auth-card .auth-footer a {
+    color: #1d3557;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-card .auth-footer a:hover {
+    text-decoration: underline;
+}
+
+
+.auth-card .checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+.auth-card .checkbox label {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+
+
+
+.card.shadow-sm {
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03) !important;
+}
+
+.form-control, select.form-control, input[type="date"].form-control {
+    height: 42px;
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    font-size: 0.95rem;
+    color: #495057;
+    transition: all 0.2s;
+}
+
+.form-control:focus, select.form-control:focus, input[type="date"].form-control:focus {
+    border-color: #1d3557;
+    box-shadow: 0 0 0 0.2rem rgba(29, 53, 87, 0.15);
+}
+
+.btn-outline-secondary {
+    border-radius: 8px;
+    font-weight: 500;
+    color: #6c757d;
+    border-color: #ced4da;
+}
+.btn-outline-secondary:hover {
+    background-color: #f8f9fa;
+    color: #1d3557;
+    border-color: #1d3557;
+}
+
+.list-group-item {
+    border-radius: 10px !important;
+    border: 1px solid #e9ecef !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.list-group-item:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+    transform: translateY(-2px);
+}
+
+.list-group-item h5 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+#add-form {
+    border: 1px solid #d0dbe8;
+    background-color: #f8faff !important;
+}
+#add-form h5.card-title {
+    font-weight: 700;
+    color: #1d3557;
+    margin-bottom: 20px;
+}
+
+
+/* мобильная адаптация */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .list-group-item {
+        box-shadow: none !important;
+        border: 1px solid #dee2e6 !important;
+        margin-bottom: 10px;
+    }
+
+    .list-group-item .btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+        flex: 1;
+        text-align: center;
+    }
+
+    .mt-2 {
+        display: flex;
+        gap: 10px;
+    }
+
+    #add-form .card-body {
+        padding: 15px;
+    }
+
+    .filter-box {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .w-md-auto {
+        width: 100% !important;
+    }
+}
+@media (min-width: 769px) {
+    .w-md-auto {
+        width: auto !important;
+    }
+}
